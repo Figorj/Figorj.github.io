@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>José María Salvador — Research &amp; engineering</title>
     <meta name="description" content="Computer science and philosophy at Yale. Selected work in machine learning, software engineering and computational research.">
-    <meta name="theme-color" content="#151619">
+    <meta name="theme-color" content="#2038b6">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="canonical" href="https://figorj.github.io/">
     <meta property="og:type" content="website">
@@ -16,141 +16,70 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preload" as="font" href="fonts/newsreader-latin-opsz-normal.woff2" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/portfolio.js" defer>
+    <link rel="stylesheet" href="css/chapters.css">
+    <script src="js/chapters.js" defer>
     </script>
   </head>
-  <body><a class="skip" href="#main">Skip to content</a>
-    <div id="top">
-    </div>
-    <header class="topbar">
-      <div class="wrap nav-inner"><a class="identity" aria-label="José María Salvador, home" href="index.html"><span class="glyph" aria-hidden="true"></span><span>JMS<span class="brand-dot">.</span></span></a>
-        <nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#experience">Experience</a><a href="index.html#about">About</a>
-        </nav>
-        <a class="resume" href="Jose_Maria_Salvador_Resume.pdf">Résumé <span class="document-icon" aria-hidden="true"></span></a>
-      </div>
-    </header>
-    <main id="main">
-      <section class="hero" aria-labelledby="name" data-theme="asteroid">
-        <div class="hero-inner wrap">
-          <div class="intro">
-            <p class="eyebrow hero-tag"><span class="rule"></span>Research &amp; engineering</p>
-            <h1 id="name">José María<br><em>Salvador<span>.</span></em>
-            </h1>
-            <p class="statement">I study computer science and philosophy at Yale. I build models that interpret images, read code, and trace the paths of asteroids.</p>
-            <div class="actions"><a class="button" href="#work">Explore my work</a><a class="text-link" href="#contact">Get in touch</a>
-            </div>
-          </div>
-          <figure class="showcase" aria-label="Featured projects">
-            <div class="visual">
-              <div class="scene scene-asteroid" data-scene="asteroid"><img class="rock" src="assets/asteroid.webp" alt="Artist’s impression of asteroid 1985 JA against orbital tracks" width="1000" height="1000"><span class="leader" aria-hidden="true">3553 MERA</span>
-              </div>
-              <div class="scene scene-sensor" data-scene="sensor" hidden><img class="full-art" src="assets/sensor.webp" alt="Illustrated sensor scan of a surface in teal light" width="1080" height="660" loading="lazy">
-              </div>
-              <div class="scene scene-routes" data-scene="routes" hidden><img class="full-art" src="assets/routes.webp" alt="Illustrated delivery route across a topographic map" width="1080" height="660" loading="lazy">
-              </div>
-              <div class="scene scene-attention" data-scene="attention" hidden><img class="full-art" src="assets/attention.webp" alt="Illustrated self-attention matrix in violet" width="1080" height="660" loading="lazy">
-              </div>
-            </div>
-            <figcaption><a id="feature-link" href="projects/asteroid-orbit.html"><span class="eyebrow feature-field" id="feature-field">Orbital mechanics</span><span class="feature-title" id="feature-title">Asteroid 1985 JA</span></a>
-              <div class="viewer-controls" hidden>
-                <button type="button" id="previous" aria-label="Previous featured project"><span class="chevron left"></span>
-                </button>
-                <span id="counter" aria-hidden="true">01 / 04</span>
-                <button type="button" id="next" aria-label="Next featured project"><span class="chevron"></span>
-                </button>
-              </div>
-            </figcaption>
-            <span class="sr-only" id="scene-status" aria-live="polite"></span>
-          </figure>
-        </div>
-      </section>
-      <section id="work" class="work section">
-        <div class="wrap">
-          <div class="section-head">
-            <h2>Selected <em>work.</em>
-            </h2>
-            <div class="filters" aria-label="Filter projects" role="group" hidden>
-              <button type="button" data-filter="All" aria-pressed="true">All</button>
-              <button type="button" data-filter="Engineering" aria-pressed="false">Engineering</button>
-              <button type="button" data-filter="Research" aria-pressed="false">Research</button>
-            </div>
-          </div>
-          <div class="cards">
-            <article class="project-card" data-type="Engineering"><a class="card-link" href="projects/sensor-modeling.html">
-              <div class="tile-image"><img src="assets/sensor.webp" width="1080" height="660" alt="Illustrated sensor scan of a surface in teal light" loading="lazy">
-              </div>
-              <div class="card-meta"><span class="eyebrow"><i class="swatch sensor"></i>Generative AI</span><span>imec · SENSAI</span>
-              </div>
-              <h3>Modeling image sensors</h3>
-              <p>Image-to-image models for a new sensor modeling framework.</p>
-              </a>
-            </article>
-            <article class="project-card" data-type="Research"><a class="card-link" href="projects/last-mile-delivery.html">
-              <div class="tile-image"><img src="assets/routes.webp" width="1080" height="660" alt="Illustrated delivery route across a topographic map" loading="lazy">
-              </div>
-              <div class="card-meta"><span class="eyebrow"><i class="swatch routes"></i>Quantum computing</span><span>Yale Quantum Computing</span>
-              </div>
-              <h3>Last-mile food delivery</h3>
-              <p>Quantum optimization for getting agricultural goods to their destination.</p>
-              </a>
-            </article>
-            <article class="project-card" data-type="Research"><a class="card-link" href="projects/vulnerability-detection.html">
-              <div class="tile-image"><img src="assets/attention.webp" width="1080" height="660" alt="Illustrated self-attention matrix in violet" loading="lazy">
-              </div>
-              <div class="card-meta"><span class="eyebrow"><i class="swatch attention"></i>Machine learning</span><span>Independent research</span>
-              </div>
-              <h3>Reading code with attention</h3>
-              <p>A transformer trained to recognize vulnerabilities in source code.</p>
-              </a>
-            </article>
-            <article class="project-card" data-type="Research"><a class="card-link" href="projects/asteroid-orbit.html">
-              <div class="tile-image asteroid-tile"><img src="assets/asteroid.webp" width="1000" height="1000" alt="Artist’s impression of asteroid 1985 JA against orbital tracks" loading="lazy">
-              </div>
-              <div class="card-meta"><span class="eyebrow"><i class="swatch asteroid"></i>Orbital mechanics</span><span>Summer Science Program</span>
-              </div>
-              <h3>Finding the orbit of 1985 JA</h3>
-              <p>From three observations to the trajectory of a near-Earth asteroid.</p>
-              </a>
-            </article>
-          </div>
-          <span id="filter-status" class="sr-only" aria-live="polite"></span>
-        </div>
-      </section>
-      <section id="experience" class="experience section">
-        <div class="wrap">
-          <div class="section-head">
-            <h2>Experience<em>.</em>
-            </h2>
-          </div>
-          <div class="jobs">
-            <details class="job" open>
-              <summary><span class="job-org">Yale College Dean’s Office</span><span class="job-role">Software Developer Associate</span><span class="period">August 2025 – present</span><span class="plus" aria-hidden="true"></span>
-              </summary>
-              <div class="job-copy">
-                <p class="eyebrow">New Haven, Connecticut</p>
-                <p>On a team of eight, I build software used by 20,000+ students and faculty. My natural-language retrieval tool lets staff query institutional records and cut turnaround on ad hoc requests by about 60%.</p>
-              </div>
-            </details>
-            <details class="job" >
-              <summary><span class="job-org">imec</span><span class="job-role">AI Research Engineer</span><span class="period">May – June 2025</span><span class="plus" aria-hidden="true"></span>
-              </summary>
-              <div class="job-copy">
-                <p class="eyebrow">Leuven, Belgium</p>
-                <p>On the SENSAI team, I trained generative image models for sensor modeling and built scalable training pipelines. The models improved FID by over 20%.</p>
-              </div>
-            </details>
-            <details class="job" >
-              <summary><span class="job-org">Yale College Dean’s Office</span><span class="job-role">Software Developer for Library</span><span class="period">September 2024 – May 2025</span><span class="plus" aria-hidden="true"></span>
-              </summary>
-              <div class="job-copy">
-                <p class="eyebrow">New Haven, Connecticut</p>
-                <p>I automated reporting and ticket creation with Python and Selenium, reducing the time those workflows took by 85%.</p>
-              </div>
-            </details>
-          </div>
-        </div>
-      </section>
-      <section id="about" class="about section">
+<body class="atlas"><a class="skip" href="#main">Skip to content</a>
+<header class="atlas-head"><a class="sig" href="#top" aria-label="José María Salvador, home"><span class="sunmark" aria-hidden="true"></span> JMS.</a>
+<nav aria-label="Chapters"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+<a class="cv" href="Jose_Maria_Salvador_Resume.pdf">Résumé</a></header>
+<main id="main"><section class="chapter ch-cover" id="top" data-type="cover" aria-label="Portfolio — José María Salvador.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Research &amp; engineering</p>
+<h1>José María<br><em>Salvador.</em></h1><p class="intro-text">I’m a Yale student from Monterrey. I build models to study how machines see, how software behaves, and how people make decisions.</p><a class="explore" href="#work">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+<figure class="instrument"><div class="drawing"><img class="poster" src="assets/mera-print.webp" alt="" fetchpriority=high><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>3553 Mera</strong><span>Near-Earth asteroid</span></figcaption></figure></div>
+<div class="folio"><span>Computer science × Philosophy</span><span>Class of 2028</span></div></div></section>
+<section class="chapter ch-orbit" id="work" data-type="orbit" aria-label="Work — Finding an orbit.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Work <span class="chapter-number">01 / 03</span></p>
+<h2>Finding an<br><em>orbit.</em></h2><p class="intro-text">Three sightings, each at a different moment in the night sky. At UNC Chapel Hill, I wrote a Python program to estimate the trajectory of near-Earth asteroid 1985 JA using Gauss’s method.</p><p class="detail">Monte Carlo simulations helped me explore how uncertainty in each observation changed the predicted path.</p><a class="case-link" href="projects/asteroid-orbit.html">Fit an orbit</a></div>
+<figure class="instrument"><div class="drawing"><img class="poster" src="assets/asteroid.webp" alt="" loading=lazy><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>Orbit determination</strong><span>1985 JA / planar illustration</span></figcaption></figure></div>
+<div class="folio"><span>Summer Science Program · 2023</span><span>Python · N-body simulation</span></div></div></section>
+<section class="chapter ch-route" id="routes" data-type="route" aria-label="Work — The last mile.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Work <span class="chapter-number">02 / 03</span></p>
+<h2>The last<br><em>mile.</em></h2><p class="intro-text">How do you route perishable food when every extra mile costs time? I research quantum optimization for the final stage of agricultural supply chains.</p><p class="detail">I co-authored a use case featured in the Open Quantum Institute’s 2024 white paper on sustainable development.</p><a class="case-link" href="projects/last-mile-delivery.html">Read the project</a></div>
+<figure class="instrument"><div class="drawing"><img class="poster" src="assets/routes.webp" alt="" loading=lazy><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>Last-mile delivery</strong><span>Illustrative route network</span></figcaption></figure></div>
+<div class="folio"><span>Yale Quantum Computing · 2024–present</span><span>Routing · Quantum computing</span></div></div></section>
+<section class="chapter ch-matrix" id="attention" data-type="matrix" aria-label="Work — Reading code with attention.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Work <span class="chapter-number">03 / 03</span></p>
+<h2>Reading code<br><em>with attention.</em></h2><p class="intro-text">A line of code can look harmless in isolation. I adapted a transformer to classify functions in the ReVeal dataset, using attention to capture relationships across a function.</p><p class="detail">The model achieved over 90% accuracy in the reported evaluation. The work received the Premio Rómulo Garza and was published in NHSJS.</p><a class="case-link" href="projects/vulnerability-detection.html">Read the research</a></div>
+<figure class="instrument"><div class="drawing"><img class="poster" src="assets/attention.webp" alt="" loading=lazy><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>Self-attention</strong><span>Illustrative token relationships</span></figcaption></figure></div>
+<div class="folio"><span>Independent research · 2023</span><span>Python · RoBERTa · ReVeal</span></div></div></section>
+<section class="chapter ch-vision" id="experience" data-type="vision" aria-label="Experience — Sensor models at imec.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Experience <span class="chapter-number">01 / 04</span></p>
+<h2>Sensor models<br><em>at imec.</em></h2><p class="intro-text">On the SENSAI team, I built image-to-image models for a sensor modeling framework. I trained diffusion models, GANs, and variational autoencoders to approximate the appearance of sensor output.</p><p class="detail">The models improved Fréchet Inception Distance by over 20%. I built the training pipelines in PyTorch, NumPy, and Hugging Face.</p><a class="case-link" href="projects/sensor-modeling.html">Explore the work</a></div>
+<figure class="instrument"><div class="drawing"><img class="poster" src="assets/flower.webp" alt="" loading=lazy><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>Image segmentation</strong><span>Illustrative color-based detections · <a href="https://www.flickr.com/photos/vultilion/6056698931/">Photo by vultilion</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption></figure></div>
+<div class="folio"><span>AI Research Engineer · Leuven · 2025</span><span>Machine learning · Computer vision</span></div></div></section>
+<section class="chapter ch-retrieval" id="yale" data-type="retrieval" aria-label="Experience — Asking better questions.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Experience <span class="chapter-number">02 / 04</span></p>
+<h2>Asking better<br><em>questions.</em></h2><p class="intro-text">At the Yale College Dean’s Office, I built a tool that lets staff query institutional records in plain language. Ad hoc data requests took about 60% less time.</p><p class="detail">I work on a team of eight supporting software used by more than 20,000 students and faculty.</p></div>
+<figure class="instrument"><div class="drawing"><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>Record retrieval</strong><span>Illustrative query and records</span></figcaption></figure></div>
+<div class="folio"><span>Software Developer Associate · 2025–present</span><span>Natural language processing · Yale</span></div></div></section>
+<section class="chapter ch-records" id="library" data-type="records" aria-label="Experience — Less time on paperwork.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Experience <span class="chapter-number">03 / 04</span></p>
+<h2>Less time on<br><em>paperwork.</em></h2><p class="intro-text">Before working on natural-language search, I worked on library software at the Yale College Dean’s Office. I automated two recurring tasks for staff who created reports and filed tickets.</p><p class="detail">Python and Selenium took over repeated steps in the workflow, cutting the time to create reports and tickets by 85%.</p></div>
+<figure class="instrument"><div class="drawing"><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>Workflow automation</strong><span>Illustrative document sequence</span></figcaption></figure></div>
+<div class="folio"><span>Software Developer for Library · 2024–25</span><span>Python · Selenium · Yale</span></div></div></section>
+<section class="chapter ch-mandarin" id="beijing" data-type="mandarin" aria-label="Experience — Learning in Beijing.">
+<div class="frame"><div class="ground" aria-hidden="true"></div>
+<div class="frame-inside"><div class="scene-copy"><p class="chapter-kicker"><span class="small-rule"></span>Experience <span class="chapter-number">04 / 04</span></p>
+<h2>Learning in<br><em>Beijing.</em></h2><p class="intro-text">A Yale Light Fellowship took me to Beijing for a summer of fully funded Mandarin immersion. I studied intermediate Chinese in a setting where the language was part of daily life.</p><p class="detail">The summer before, I studied media psychology and East Asian philosophy at Yonsei in Seoul.</p></div>
+<figure class="instrument"><div class="drawing"><canvas width="820" height="620" aria-hidden="true"></canvas></div>
+<figcaption><strong>北京 · Běijīng</strong><span>Mandarin character study</span></figcaption></figure></div>
+<div class="folio"><span>Yale Light Fellow · Beijing · 2026</span><span>Mandarin · Language immersion</span></div></div></section>      <section id="about" class="about section">
         <div class="wrap about-grid">
           <div>
             <p class="eyebrow">About me</p>
@@ -192,5 +121,4 @@
         </div>
       </div>
     </footer>
-  </body>
-</html>
+<div class="directory" id="chapter-directory" hidden><div class="directory-body"><p class="directory-label">Navigate the portfolio</p><h2>Chapter <em>index.</em></h2><div class="index-groups"><div><h3>Work</h3><a href="#work">Finding an orbit.</a><a href="#routes">The last mile.</a><a href="#attention">Reading code with attention.</a></div><div><h3>Experience</h3><a href="#experience">Sensor models at imec.</a><a href="#yale">Asking better questions.</a><a href="#library">Less time on paperwork.</a><a href="#beijing">Learning in Beijing.</a></div><div><h3>Profile</h3><a href="#top">Introduction</a><a href="#about">About José María</a><a href="#contact">Contact</a></div></div></div></div><div class="travel" hidden><div class="travel-inner"><button class="index-toggle" aria-expanded="false" aria-controls="chapter-directory"><span class="menu-lines" aria-hidden="true"></span><span>Index</span></button><div class="progress"><i></i></div><a class="next-chapter" href="#work">Work <span aria-hidden="true">↓</span></a></div></div></body></html>

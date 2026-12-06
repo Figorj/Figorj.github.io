@@ -19,17 +19,19 @@ Later commits to the publishing branch update the site. The bundled PDF is the s
 
 | File or directory | Content |
 | --- | --- |
-| `index.html` | Introduction, featured artwork, project cards, experience and education |
+| `index.html` | Full-screen chapters, case-study links, education, and the chapter index |
 | `projects/` | Four standalone project pages, including publications and the orbit model |
-| `css/style.css` | Site typography, color themes, motion and responsive layout |
-| `js/portfolio.js` | Featured-project controls and work filters |
+| `css/style.css` | Shared typography, project detail pages and responsive layout |
+| `js/chapters.js`, `css/chapters.css` | Scroll-linked illustrations, full-screen scenes, accessible chapter navigation, and the return to the opening |
 | `js/orbit.js`, `css/orbit.css` | Interactive two-dimensional orbit fit from the starter |
 | `assets/` | Original project illustrations. These are artistic interpretations. |
 | `Jose_Maria_Salvador_Resume.pdf` | Replace this file with a newer résumé using the same filename |
 | `og.png`, `favicon.svg` | Social preview image and browser icon |
 
-To feature a different project, update its artwork and card in the homepage, the matching entry in `js/portfolio.js`, and the project page itself. When changing the public domain or moving to a project site, update the canonical and Open Graph URLs in the five HTML files. Navigation and asset paths are relative.
+The homepage uses native scrolling. Each chapter has a section ID for direct links. Update the corresponding scene and index entry when adding a project. When changing the public domain or moving to a project site, update the canonical and Open Graph URLs in the five HTML files. Navigation and asset paths are relative.
 
 ## Credits
 
 Newsreader by Production Type is distributed under the SIL Open Font License, included in `fonts/LICENSE.txt`. The orbital illustration interprets asteroid 1985 JA. The interactive model fits a planar conic through three points, with the Sun at a focus. The research project used Gauss’s method with astronomical observations.
+
+The imec illustration uses a WebP conversion of [a flower photograph by vultilion](https://www.flickr.com/photos/vultilion/6056698931/), used under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The boxes show connected regions in a color mask of the sample image. The scene is an illustration of computer vision.
