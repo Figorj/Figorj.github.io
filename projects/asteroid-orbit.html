@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Finding the orbit of 1985 JA — José María Salvador</title>
+    <meta name="description" content="From three observations to the trajectory of a near-Earth asteroid.">
+    <meta name="theme-color" content="#151619">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://figorj.github.io/projects/asteroid-orbit.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Finding the orbit of 1985 JA — José María Salvador">
+    <meta property="og:description" content="From three observations to the trajectory of a near-Earth asteroid.">
+    <meta property="og:url" content="https://figorj.github.io/projects/asteroid-orbit.html">
+    <meta property="og:image" content="https://figorj.github.io/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="font" href="../fonts/newsreader-latin-opsz-normal.woff2" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/orbit.css">
+    <script src="../js/orbit.js" defer>
+    </script>
+  </head>
+  <body><a class="skip" href="#main">Skip to content</a>
+    <div id="top">
+    </div>
+    <header class="topbar">
+      <div class="wrap nav-inner"><a class="identity" aria-label="José María Salvador, home" href="../index.html"><span class="glyph" aria-hidden="true"></span><span>JMS<span class="brand-dot">.</span></span></a>
+        <nav aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#about">About</a>
+        </nav>
+        <a class="resume" href="../Jose_Maria_Salvador_Resume.pdf">Résumé <span class="document-icon" aria-hidden="true"></span></a>
+      </div>
+    </header>
+    <main id="main" class="case-page case-asteroid">
+      <header class="case-mast">
+        <div class="wrap"><a href="../index.html#work" class="return">All work</a>
+          <div class="case-grid">
+            <div>
+              <p class="eyebrow hero-tag"><span class="rule"></span>Orbital mechanics</p>
+              <h1>Finding the orbit of 1985 JA<em>.</em>
+              </h1>
+              <p class="case-org">Summer Science Program · June – July 2023</p>
+            </div>
+            <div class="tile-image asteroid-tile"><img src="../assets/asteroid.webp" width="1000" height="1000" alt="Artist’s impression of asteroid 1985 JA against orbital tracks" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="wrap case-content">
+        <div class="case-text">
+          <aside>
+            <p class="eyebrow">Role &amp; setting</p>
+            <p>Computational astronomy<br>UNC Chapel Hill</p>
+            <p class="eyebrow">Methods</p>
+            <p>Python · Gauss’s method · Monte Carlo</p>
+          </aside>
+          <section aria-label="Project overview">
+            <h2>How much of an asteroid’s path can you recover from just a few observations?</h2>
+            <p>At the Summer Science Program at UNC Chapel Hill, I studied near-Earth asteroid 1985 JA, also known as 3553 Mera. I wrote a Python program that used Gauss’s method to estimate its trajectory from three or more observations.</p>
+            <p>I used Monte Carlo simulations to explore how uncertainty in the observations affected the result, and N-body simulations to refine the predicted trajectory.</p>
+          </section>
+        </div>
+        <section class="model" aria-labelledby="model-title">
+          <h2 id="model-title">Fit an <em>orbit.</em>
+          </h2>
+          <noscript>
+            <p>Enable JavaScript to run the interactive chart.</p>
+          </noscript>
+          <figure class="orbit" id="orbit">
+<svg class="orbit-svg" id="orbit-svg" viewBox="-205 -185 530 390" role="group" aria-label="Interactive chart of an asteroid orbit around the Sun, with the orbits of Earth and Mars for scale">
+            <defs>
+              <radialGradient id="sun-glow">
+                <stop offset="0" stop-color="#edf3f9" stop-opacity="0.34"/>
+                <stop offset="1" stop-color="#edf3f9" stop-opacity="0"/>
+              </radialGradient>
+              <!-- Lets the path fade out at the edges of the chart instead of running over the text. -->
+              <filter id="chart-soften" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur id="chart-soften-blur" stdDeviation="8"/>
+              </filter>
+              <mask id="chart-fade" maskUnits="userSpaceOnUse" x="-205" y="-185" width="530" height="390">
+                <rect id="chart-fade-rect" x="-190" y="-170" width="500" height="360" fill="#fff" filter="url(#chart-soften)"/>
+              </mask>
+            </defs>
+
+            <circle class="sun-glow" cx="0" cy="0" r="62" fill="url(#sun-glow)"/>
+            <circle class="ref-orbit" cx="0" cy="0" r="100"/>
+            <circle class="ref-orbit" cx="0" cy="0" r="152.4"/>
+            <text class="chart-label" id="label-earth">Earth</text>
+            <text class="chart-label" id="label-mars">Mars</text>
+
+            <g id="scale-bar" aria-hidden="true">
+              <line class="scale-line" id="scale-line" x1="0" y1="0" x2="100" y2="0"/>
+              <text class="chart-label" id="scale-text">1 AU, Earth to Sun</text>
+            </g>
+
+            <g mask="url(#chart-fade)">
+              <path class="orbit-path" id="orbit-path" d=""/>
+            </g>
+
+            <circle class="sun" id="sun" cx="0" cy="0" r="6"/>
+            <circle class="planet" id="earth" r="3.5"/>
+            <circle class="planet" id="mars" r="3"/>
+
+            <g mask="url(#chart-fade)">
+              <g id="asteroid-group">
+                <circle class="asteroid" id="asteroid" r="5"/>
+                <text class="chart-label chart-label--bright" id="label-asteroid">1985 JA</text>
+              </g>
+            </g>
+
+            <g class="handle" id="handle-1" tabindex="0" role="button" aria-label="Sighting 1. Drag it, or use the arrow keys, to move it.">
+              <circle class="handle-hit" r="24"/><circle class="handle-ring" r="11"/><text class="handle-num">1</text>
+            </g>
+            <g class="handle" id="handle-2" tabindex="0" role="button" aria-label="Sighting 2. Drag it, or use the arrow keys, to move it.">
+              <circle class="handle-hit" r="24"/><circle class="handle-ring" r="11"/><text class="handle-num">2</text>
+            </g>
+            <g class="handle" id="handle-3" tabindex="0" role="button" aria-label="Sighting 3. Drag it, or use the arrow keys, to move it.">
+              <circle class="handle-hit" r="24"/><circle class="handle-ring" r="11"/><text class="handle-num">3</text>
+            </g>
+          </svg>
+
+          <dl class="readouts">
+            <div><dt>Eccentricity</dt><dd id="out-e">0.32</dd></div>
+            <div><dt>Semi-major axis</dt><dd id="out-a">1.64 AU</dd></div>
+            <div><dt>Period</dt><dd id="out-t">2.11 years</dd></div>
+            <div><dt>Closest to the Sun</dt><dd id="out-q">1.12 AU</dd></div>
+          </dl>
+
+          <div class="orbit-foot">
+            <p class="orbit-status" id="orbit-status" aria-live="polite">1985 JA, a near-Earth asteroid of the Amor group.</p>
+            <p class="orbit-controls">
+              <button class="text-button" id="orbit-reset" type="button" hidden>Reset to 1985 JA</button>
+              <button class="text-button" id="orbit-toggle" type="button">Pause</button>
+            </p>
+          </div>
+
+          <figcaption>Move one of the three numbered sightings, or focus it and use the arrow keys. The chart fits a new orbit and recalculates its period. This teaching model works in two dimensions. The original research used Gauss’s method in three dimensions.</figcaption>
+        </figure></section><a href="sensor-modeling.html" class="next-project"><span class="eyebrow">Next project</span><span>Modeling image sensors</span></a></div></main><footer id="contact"><div class="wrap"><div class="foot-main"><div><p class="eyebrow">Contact</p><h2>Get in <em>touch.</em></h2></div><div class="foot-links"><a href="mailto:josemaria.salvador@yale.edu">josemaria.salvador@yale.edu</a><div><a href="https://github.com/Figorj" rel="me">GitHub</a><a href="https://www.linkedin.com/in/josemsalv" rel="me">LinkedIn</a><a href="../Jose_Maria_Salvador_Resume.pdf" download>Download résumé</a></div></div></div><div class="foot-end"><span>José María Salvador</span><a href="#top">Back to top</a></div></div></footer></body></html>
