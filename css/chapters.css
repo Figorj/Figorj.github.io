@@ -1,0 +1,79 @@
+/* Each chapter owns one viewport and a short stretch of native scroll. */
+.atlas { --head: 4.5rem; --pad: clamp(1.15rem,4.5vw,5rem); background:#2038b6; }
+.atlas #main {display:block}
+.atlas-head {position:fixed;inset:0 0 auto;z-index:20;height:var(--head);display:flex;align-items:center;padding:0 var(--pad);gap:clamp(1.4rem,4vw,4rem);color:#fffdee;background:#11152c20;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff42}
+.atlas-head .sig {display:flex;align-items:center;gap:.55rem;font:600 1.65rem var(--serif);letter-spacing:-.09em}
+.atlas-head .sunmark {font:2rem/1 Georgia,serif;color:#fffba4}
+.atlas-head nav {display:flex;margin-left:auto;gap:clamp(1rem,3vw,3rem)}
+.atlas-head nav a,.cv {font:500 .88rem var(--sans)}
+.atlas-head nav a[aria-current] {text-decoration:underline;text-underline-offset:.4rem}
+.cv {border:1px solid #ffffff80;border-radius:20rem;padding:.45rem 1rem}
+.atlas-head.dark-text {background:#f3f1ebf2;color:#191a1c;border-color:#0002}
+.atlas-head.dark-text .sunmark {color:#243aa9}
+.atlas-head.dark-text .cv {border-color:#777}
+.atlas .chapter {--base:#1d35ae;--tone:#f3f0d9;--accent:#f2ff87;--mist:#405de5;scroll-margin:0;position:relative;background:var(--base);color:var(--tone);min-height:152svh}
+.chapter .frame {position:sticky;top:0;min-height:100svh;display:grid;align-content:center;isolation:isolate;padding:calc(var(--head) + 1.1rem) var(--pad) 6.6rem;overflow:hidden}
+.ground {position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 76% 48%,var(--mist),transparent 64%),var(--base)}
+.ground::after {content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#ffffff36 .75px,transparent 1px);background-size:31px 31px;opacity:.38;mask-image:linear-gradient(90deg,transparent,#000 65%)}
+.atlas .ch-orbit {--base:#1f1719;--mist:#653627;--accent:#ffb372}
+.atlas .ch-route {--base:#152c27;--mist:#38644b;--accent:#d8f778}
+.atlas .ch-matrix {--base:#2a1c42;--mist:#594680;--accent:#d8b5ff}
+.atlas .ch-vision {--base:#073e42;--mist:#11696b;--accent:#b2ffe4}
+.atlas .ch-retrieval {--base:#152845;--mist:#35567e;--accent:#a8d9ff}
+.atlas .ch-records {--base:#3b2925;--mist:#734b39;--accent:#ffd7a6}
+.atlas .ch-mandarin {--base:#832d26;--mist:#b84e3b;--accent:#ffe0af}
+.frame-inside {margin:auto;width:100%;max-width:100rem;display:grid;align-items:center;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(0rem,2vw,2.3rem)}
+.scene-copy {position:relative;z-index:1}
+.chapter-kicker,.folio,.instrument figcaption,.travel-inner,.directory-label,.index-groups h3 {font:400 .78rem/1.45 var(--mono);letter-spacing:.06em}
+.chapter-kicker {display:flex;align-items:center;gap:.7rem;color:var(--accent);text-transform:uppercase;margin:0 0 clamp(1.2rem,2.7vw,3rem)}
+.small-rule {width:2rem;height:1px;background:currentColor}.chapter-number {opacity:.83;margin-left:.2rem}
+.scene-copy h1,.scene-copy h2 {font:400 clamp(4.2rem,7.6vw,8.9rem)/.88 var(--serif);letter-spacing:-.07em;margin:0 0 clamp(1rem,2vw,2rem)}
+.scene-copy h1 {font-size:clamp(5.5rem,9.4vw,11.2rem)}
+.scene-copy h1 em,.scene-copy h2 em {letter-spacing:-.07em}
+.scene-copy .intro-text,.scene-copy .detail {line-height:1.55;max-width:32rem;text-wrap:pretty}
+.scene-copy .intro-text {font-size:clamp(1rem,1.3vw,1.25rem)}.scene-copy .detail {margin-top:.7rem;font-size:1rem;color:color-mix(in srgb,var(--tone) 84%,var(--base))}
+.explore,.case-link {display:inline-flex;align-items:center;gap:.9rem;margin-top:1.4rem;color:var(--accent);padding:.25rem 0;border-bottom:1px solid currentColor;font-size:.95rem}
+.instrument {min-width:0;margin:0;position:relative}
+.drawing {width:100%;aspect-ratio:820/620;position:relative;max-height:67svh}
+.drawing canvas,.drawing .poster {width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+.drawing canvas {display:none}
+.drawing.rendered canvas {display:block}.drawing.rendered .poster {visibility:hidden}
+.instrument figcaption {display:flex;gap:.35rem 1rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap;border-top:1px solid #ffffff4d;padding-top:.55rem;letter-spacing:.02em}
+.instrument figcaption strong {font-weight:500;color:var(--accent)}
+.instrument figcaption span {font-size:.73rem;color:var(--tone)}.instrument figcaption a {text-decoration:underline}
+.folio {position:absolute;left:var(--pad);right:var(--pad);bottom:3.55rem;display:flex;justify-content:space-between;gap:1rem;color:var(--tone);opacity:.86}
+.travel {position:fixed;inset:auto 0 0;z-index:22;background:#14151bea;color:#fffdf5;backdrop-filter:blur(10px)}
+.travel-inner {display:flex;align-items:center;gap:1.3rem;height:2.95rem;padding:0 var(--pad)}
+.index-toggle {border:0;background:none;color:inherit;padding:.4rem .25rem .4rem 0;display:flex;align-items:center;gap:.5rem;font:inherit}
+.menu-lines {width:.9rem;height:.6rem;border-block:1px solid currentColor;display:inline-block}
+.progress {height:2px;background:#ffffff3a;flex:1}.progress i {display:block;background:#edfd95;height:100%;transform-origin:left;transform:scaleX(var(--travel-progress,0))}
+.next-chapter {display:flex;align-items:center;gap:.7rem;color:#f3f0d9}.next-chapter span {font:1.1rem var(--sans)}
+.directory {position:fixed;inset:var(--head) 0 2.95rem;z-index:21;overflow:auto;background:#17258a;color:#faf9e6;padding:clamp(1.3rem,5vw,6rem) var(--pad)}.directory-body {max-width:85rem;margin:auto}.directory-label {color:#eff791;text-transform:uppercase;margin-bottom:.8rem}
+.index-groups {display:grid;grid-template-columns:1fr 1fr .7fr;gap:2rem;margin-top:2rem}.index-groups h3 {text-transform:uppercase;color:#eefc95;border-top:1px solid #ffffff50;padding-top:.7rem}.index-groups a {display:block;font:1.65rem/1.1 var(--serif);margin-top:.8rem}
+.atlas #about {background:var(--paper);color:var(--ink);scroll-margin-top:var(--head);padding-block:clamp(5rem,10vw,10rem)}
+.atlas #contact {scroll-margin-top:var(--head);padding-bottom:3.4rem}
+.reprise {pointer-events:none}
+@media(min-width:801px){.ch-route .frame-inside,.ch-retrieval .frame-inside,.ch-mandarin .frame-inside {grid-template-columns:1.1fr .9fr}.ch-route .instrument,.ch-retrieval .instrument,.ch-mandarin .instrument {grid-area:1/1}.ch-route .scene-copy,.ch-retrieval .scene-copy,.ch-mandarin .scene-copy {grid-area:1/2;padding-left:2rem}}
+@media(max-width:800px){
+ .atlas {--head:3.5rem}.atlas-head {gap:1.25rem}.atlas-head .sig {font-size:1.4rem}.atlas-head .sunmark{font-size:1.6rem}
+ .frame-inside {grid-template-columns:1fr;gap:1rem;max-width:39rem}.chapter .frame {padding-top:calc(var(--head) + 1.35rem);padding-bottom:5.5rem}
+ .chapter-kicker {margin-bottom:1rem}.scene-copy h1,.scene-copy h2 {font-size:clamp(3.15rem,10vw,5rem);margin-bottom:1rem}.scene-copy h1 {font-size:clamp(4.35rem,14vw,6.5rem)}
+ .scene-copy .intro-text,.scene-copy .detail {font-size:1rem;line-height:1.44}.scene-copy .detail {margin-top:.45rem}
+ .drawing {height:clamp(12rem,30svh,24rem);max-height:none}.ch-cover .drawing {height:clamp(13rem,34svh,25rem)}
+ .instrument figcaption{font-size:.74rem}.folio {bottom:3.45rem}.folio span:last-child {display:none}
+ .explore,.case-link {margin-top:.8rem}.index-groups {grid-template-columns:1fr 1fr}.index-groups a {font-size:1.35rem}
+}
+@media(max-width:420px){.atlas-head {gap:.8rem}.atlas-head nav {gap:.75rem}.cv {padding:.4rem .65rem}.atlas-head nav a,.cv {font-size:.8rem}.atlas-head .sig {gap:.25rem}.instrument figcaption {gap:.15rem .6rem}}
+@media(max-height:720px) and (min-width:801px){.scene-copy h1,.scene-copy h2 {font-size:clamp(4rem,7.3vw,6rem)}.chapter-kicker{margin-bottom:1rem}.drawing {max-height:57svh}}
+@media(prefers-reduced-motion:reduce){.atlas .chapter {min-height:auto}.chapter .frame {position:relative}.reprise {display:none}}
+@media print {.atlas-head,.travel,.directory {display:none!important}.atlas .chapter,.chapter .frame {min-height:0;position:relative;break-inside:avoid}.chapter .frame {padding:1rem}.folio {position:static}.atlas .chapter{color:#111;background:white}.ground{display:none}.drawing{max-height:220px}.chapter-kicker,.scene-copy .detail {color:#111}}
+.index-open {overflow:hidden}
+.reprise .scene-copy .repeat-name {font-size:clamp(5.5rem,9.4vw,11.2rem)}
+@media(max-width:800px){.reprise .scene-copy .repeat-name {font-size:clamp(4.35rem,14vw,6.5rem)}}
+
+/* Layer speeds separate type and artwork during the handoff between scenes. */
+.scene-copy {transform:translateY(var(--copy-shift,0px))}
+.instrument {transform:translateY(var(--plate-shift,0px)) scale(var(--plate-scale,1))}
+.atlas-head .sunmark {width:1.1em;height:1.1em;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1v30M1 16h30M5.4 5.4l21.2 21.2m0-21.2L5.4 26.6' stroke='black' stroke-width='2.7'/%3E%3C/svg%3E") center/contain no-repeat}
+@media(min-width:801px){.scene-copy h1,.reprise .scene-copy .repeat-name{font-size:clamp(4.65rem,8.45vw,10rem);white-space:nowrap}}
+@media(min-width:801px) and (prefers-reduced-motion:no-preference){.atlas main>.chapter+.chapter{margin-top:-15svh;box-shadow:0 -1px 0 #ffffff26}}
