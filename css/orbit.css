@@ -1,0 +1,179 @@
+/* --- The orbit figure --------------------------------------------------- */
+
+.orbit {
+  min-width: 0;
+  margin: 0;
+}
+
+.orbit-svg {
+  --u: 1; /* chart units per screen pixel, set by orbit.js */
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ref-orbit {
+  fill: none;
+  stroke: var(--chalk-soft);
+  stroke-width: calc(1px * var(--u));
+  stroke-dasharray: calc(2px * var(--u)) calc(5px * var(--u));
+  opacity: 0.6;
+}
+
+.orbit-path {
+  fill: none;
+  stroke: var(--chalk);
+  stroke-width: calc(1.7px * var(--u));
+  stroke-linejoin: round;
+}
+
+.sun {
+  fill: var(--chalk);
+}
+
+.planet {
+  fill: var(--chalk-soft);
+}
+
+.asteroid {
+  fill: var(--marigold);
+}
+
+.scale-line {
+  stroke: var(--chalk-soft);
+  stroke-width: calc(1px * var(--u));
+}
+
+.chart-label {
+  fill: var(--chalk-soft);
+  font-family: var(--serif);
+  font-size: calc(14px * var(--u));
+  font-style: italic;
+}
+
+.chart-label--bright {
+  fill: var(--chalk);
+}
+
+.handle {
+  cursor: grab;
+  touch-action: none;
+  outline: none;
+}
+
+.handle:active {
+  cursor: grabbing;
+}
+
+.handle-hit {
+  fill: transparent;
+}
+
+.handle-ring {
+  fill: var(--plate);
+  stroke: var(--chalk);
+  stroke-width: 1.5px;
+}
+
+.handle:hover .handle-ring {
+  stroke-width: 2.5px;
+}
+
+.handle:focus-visible .handle-ring {
+  stroke: var(--marigold);
+  stroke-width: 3px;
+}
+
+.handle-num {
+  fill: var(--chalk);
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+
+.readouts {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: start;
+  gap: 0.75rem clamp(1.25rem, 2.6vw, 2.5rem);
+  margin: 0.75rem 0 0;
+}
+
+.readouts dt {
+  color: var(--chalk-soft);
+  font-size: 0.9375rem;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.readouts dd {
+  margin: 0;
+  font-size: 1.375rem;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.orbit-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  margin-top: 0.9rem;
+}
+
+.orbit-status {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+}
+
+.orbit-controls {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+}
+
+.text-button {
+  padding: 0.15rem 0;
+  border: 0;
+  background: none;
+  color: var(--chalk);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.4;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--marigold);
+  text-decoration-thickness: 0.09em;
+  text-underline-offset: 0.2em;
+}
+
+.text-button:hover {
+  text-decoration-thickness: 0.17em;
+}
+
+.text-button[hidden] {
+  display: none;
+}
+
+.orbit figcaption {
+  max-width: 38rem;
+  margin-top: 0.6rem;
+  color: var(--chalk-soft);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+
+.orbit {--chalk:#f5f0e6;--chalk-soft:#bfbbb4;--marigold:#ffa45d;--plate:#1a1b1e;background:var(--plate);padding:clamp(16px,4vw,52px);color:var(--chalk);border-radius:3px}
+.orbit svg {max-height:530px}
+.orbit figcaption {margin-top:1.1rem}
+@media(max-width:600px){.readouts{grid-template-columns:1fr 1fr}.orbit-controls{margin-top:.5rem}}
