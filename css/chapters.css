@@ -77,3 +77,40 @@
 .atlas-head .sunmark {width:1.1em;height:1.1em;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1v30M1 16h30M5.4 5.4l21.2 21.2m0-21.2L5.4 26.6' stroke='black' stroke-width='2.7'/%3E%3C/svg%3E") center/contain no-repeat}
 @media(min-width:801px){.scene-copy h1,.reprise .scene-copy .repeat-name{font-size:clamp(4.65rem,8.45vw,10rem);white-space:nowrap}}
 @media(min-width:801px) and (prefers-reduced-motion:no-preference){.atlas main>.chapter+.chapter{margin-top:-15svh;box-shadow:0 -1px 0 #ffffff26}}
+
+/* Wheel input is eased by Lenis. Touch, keyboard and text selection use
+   the browser's usual document coordinates and native scroll container. */
+html.lenis, html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto; }
+.lenis.lenis-stopped { overflow: clip; }
+[data-lenis-prevent] { overscroll-behavior: contain; }
+.work-stop { position: absolute; left: 0; width: 1px; height: 1px; pointer-events: none; }
+.work-deck { position: relative; }
+.work-deck.horizontal { height: 390svh; }
+.horizontal .work-window { position: sticky; top: 0; height: 100svh; overflow: clip; isolation: isolate; background: var(--gallery-color,#2d2020); }
+.horizontal .work-track { height: 100%; display: flex; transform: translate3d(var(--gallery-x,0%),0,0); will-change: transform; }
+.atlas .horizontal .chapter { background: transparent; flex: 0 0 100%; min-width: 0; min-height: 0; }
+.horizontal .chapter .frame { position: relative; height: 100%; min-height: 0; }
+.horizontal .chapter .ground { background: radial-gradient(ellipse at 70% 42%,color-mix(in srgb,var(--mist) 65%,transparent),transparent 66%); }
+.horizontal .scene-copy { transform: translate3d(var(--type-x,0px),0,0); opacity: var(--panel-alpha,1); }
+.horizontal .instrument { transform: translate3d(var(--art-x,0px),0,0) scale(var(--art-size,1)); }
+.horizontal .chapter:not(.is-current) { pointer-events: none; }
+.ch-route .drawing, .ch-vision .drawing { cursor: crosshair; }
+.directory:focus-visible,.work-stop:focus { outline: none; }
+@media (hover:hover) and (pointer:fine) {
+  .case-link,.explore { transition: color .18s,background-color .18s,box-shadow .18s; }
+  .case-link:hover,.case-link:focus-visible,.explore:hover,.explore:focus-visible {
+    color: var(--base); background: var(--accent); box-shadow: 0 0 0 .3rem var(--accent); text-decoration: none;
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .ch-vision .ground,.ch-retrieval .ground,.ch-records .ground,.ch-mandarin .ground {
+    background: linear-gradient(var(--previous-wash,transparent),var(--previous-wash,transparent)),radial-gradient(ellipse at 76% 48%,var(--mist),transparent 64%),var(--base);
+  }
+}
+@media (max-width:360px) {
+  .atlas-head {padding-inline:.7rem;gap:.5rem}
+  .atlas-head nav {gap:.6rem}
+  .atlas-head .sig {font-size:1.15rem}
+  .atlas-head .cv {padding:.35rem .5rem}
+}
