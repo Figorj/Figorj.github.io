@@ -28,10 +28,10 @@ Later commits to the publishing branch update the site. The bundled PDF is the s
 | `Jose_Maria_Salvador_Resume.pdf` | Replace this file with a newer résumé using the same filename |
 | `og.png`, `favicon.svg` | Social preview image and browser icon |
 
-The homepage uses native scrolling. Each chapter has a section ID for direct links. Update the corresponding scene and index entry when adding a project. When changing the public domain or moving to a project site, update the canonical and Open Graph URLs in the five HTML files. Navigation and asset paths are relative.
+The homepage uses self-hosted Lenis 1.3.17 (MIT) to ease wheel input. On wide screens, scrolling moves the three Work panels across a pinned gallery. Touch uses native scrolling. Smaller screens and reduced-motion mode present the projects vertically. Each chapter has a section ID for direct links. Update the corresponding scene and index entry when adding a project. When changing the public domain or moving to a project site, update the canonical and Open Graph URLs in the five HTML files. Navigation and asset paths are relative.
 
 ## Credits
 
 Newsreader by Production Type is distributed under the SIL Open Font License, included in `fonts/LICENSE.txt`. The orbital illustration interprets asteroid 1985 JA. The interactive model fits a planar conic through three points, with the Sun at a focus. The research project used Gauss’s method with astronomical observations.
 
-The imec illustration uses a WebP conversion of [a flower photograph by vultilion](https://www.flickr.com/photos/vultilion/6056698931/), used under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The boxes show connected regions in a color mask of the sample image. The scene is an illustration of computer vision.
+The imec illustration uses a WebP conversion of [a flower photograph by vultilion](https://www.flickr.com/photos/vultilion/6056698931/), used under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The split view compares the photograph with an illustrative grayscale, tinted, noise-added derivative. The boxes identify connected regions in a color mask of the photograph. The scene is an illustration of computer vision.
